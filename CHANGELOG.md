@@ -1,4 +1,4 @@
-# dbt_twitter v1.5.0
+# dbt_twitter v1.5.0-a1
 
 [PR #57](https://github.com/fivetran/dbt_twitter/pull/57) includes the following updates:
 
